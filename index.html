@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta name="description" content="WDD131-Dynamic Web Fundamental.">
+    <meta author="My Name" content="Kehinde Damilola Martins">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <span id="course-title">WDD 131 - Dynamic Web Fundamentals</span>
+        <nav>
+            <a
+                href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile">LinkedIn</a>
+            <a href="https://byupw.instructure.com/">Canvas</a>
+            <a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=eng&id=p7#p7">Scripture</a>
+            <a href="contact.html">Final Project</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Kehinde Damilola Martins</h1>
+        <section class="card">
+            <h2>About Me</h2>
+            <img src="images/me.jpg" alt="">
+            <p>
+                My name is Kehinde Damilola Martins, I am from Lagos, Nigeria. I am a software developer with a passion
+                for creating dynamic and user friendly web applications. I have experience in both front end and back
+                end development, and I enjoy working with technologies such as HTML, CSS, JavaScript, and various
+                frameworks. In my free time, I like to explore new programming languages and stay updated with the
+                latest trends in web development.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentyear"></span> Kehinde Damilola Martins |Ogun State, Nigeria
+        </p>
+        <p id="lastmodified">
+            Last Modified:
+            <script>
+                document.getElementById("lastmodified").innerHTML = document.lastModified;
+            </script>
+
+    </footer>
+
+</body>
+
+</html>
